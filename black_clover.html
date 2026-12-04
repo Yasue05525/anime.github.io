@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>Чёрный Клевер | Grimoire World</title>
+  <title>Чёрный Клевер — Сезон 2 · 2026 | Red Anarchy</title>
   <style>
     * {
       margin: 0;
@@ -173,6 +173,21 @@
     }
 
     /* футер */
+    .season-hero {
+      position: relative; overflow: hidden; border: 1px solid rgba(230,180,52,.45);
+      border-radius: 24px; padding: 1.5rem; margin: 0 0 1.5rem;
+      background: radial-gradient(circle at 90% 10%, rgba(185,124,30,.24), transparent 35%), linear-gradient(135deg,#18263a,#101724);
+      box-shadow: 0 16px 35px rgba(0,0,0,.28);
+    }
+    .season-kicker { color:#e6c36b; font-size:.78rem; font-weight:800; letter-spacing:.14em; text-transform:uppercase; }
+    .season-hero h2 { font-size:clamp(1.7rem,5vw,2.7rem); margin:.35rem 0; color:#ffe3a0; }
+    .season-hero p { color:#d2dced; max-width:760px; }
+    .season-label { display:inline-block; margin-top:1rem; padding:7px 12px; border-radius:30px; background:#3a2b17; color:#ffdc8a; font-size:.8rem; }
+    .season-heading { margin:1.6rem 0 .8rem; color:#f2d58b; }
+    .episode-number { color:#e6b422; font-size:.75rem; font-weight:800; letter-spacing:.1em; }
+    .season-note { margin-top:1rem; padding:1rem; border-left:3px solid #d5a83c; background:#111c2a; border-radius:12px; color:#cbd9ed; font-size:.88rem; }
+    .back-link { display:inline-block; margin-top:1.5rem; color:#f4d78c; text-decoration:none; padding:10px 16px; border:1px solid #6e5727; border-radius:30px; }
+    .back-link:hover { background:#2b2417; }
     .footer-note {
       text-align: center;
       margin-top: 2.8rem;
@@ -217,8 +232,8 @@
 <div class="container">
   <div class="hero">
     <h1>⚔️ Чёрный Клевер ⚔️</h1>
-    <p>Магия • Гильдии • Королевства • Гримуары</p>
-    <div class="badge">✦ Истинный магический рыцарь ✦</div>
+    <p>Энциклопедия мира Clover Kingdom · обновление 2026</p>
+    <div class="badge">✦ Новая глава начинается ✦</div>
   </div>
 
   <div class="nav-sections">
@@ -226,6 +241,7 @@
     <button class="nav-btn" data-section="guild">🛡️ Список Гильдий</button>
     <button class="nav-btn" data-section="kingdom">👑 Королевства</button>
     <button class="nav-btn" data-section="grimoire">📘 Гримуары</button>
+    <button class="nav-btn" data-section="season2">🍀 Сезон 2 · 2026</button>
   </div>
 
   <!-- РАЗДЕЛ МАГИЯ -->
@@ -287,6 +303,43 @@
     <p style="margin-top: 1rem; font-style: italic; background: #101826; padding: 10px; border-radius: 28px; text-align: center;">✨ Гримуар пробуждается в 15 лет — магическая книга, определяющая судьбу✨</p>
   </div>
 
+
+  <!-- АВТОРСКОЕ ПРОДОЛЖЕНИЕ 2026 -->
+  <div id="season2-section" class="section">
+    <div class="season-hero">
+      <div class="season-kicker">Red Anarchy · специальный выпуск</div>
+      <h2>🍀 Чёрный клевер: Сезон 2</h2>
+      <p>2026 год. После великих сражений Королевство Клевера вступает в новую эпоху. Магические рыцари сталкиваются с загадкой, которая угрожает самому источнику маны.</p>
+      <span class="season-label">Фанатская концепция · авторское продолжение</span>
+    </div>
+
+    <h2 class="season-heading">⚔️ Главная история</h2>
+    <div class="grid-cards">
+      <div class="card"><h3>🍀 Новая эпоха</h3><p>Королевство восстанавливает города и отряды. Аста продолжает доказывать, что даже без обычной магии можно изменить судьбу целого мира.</p><div class="meta"><span>📍 Королевство Клевера</span><span>🌅 Начало</span></div></div>
+      <div class="card"><h3>🌌 Загадка маны</h3><p>В разных регионах начинают появляться зоны, где заклинания ведут себя непредсказуемо. Магические рыцари отправляются выяснить причину.</p><div class="meta"><span>🔎 Тайна</span><span>✨ Неизвестная сила</span></div></div>
+      <div class="card"><h3>🤝 Союз королевств</h3><p>Клевер, Сердце, Бриллиант и Королевство Пики должны обменяться знаниями и объединить силы перед новой угрозой.</p><div class="meta"><span>👑 Дипломатия</span><span>🛡️ Общая защита</span></div></div>
+    </div>
+
+    <h2 class="season-heading">📺 План глав сезона</h2>
+    <div class="grid-cards">
+      <div class="card"><div class="episode-number">ГЛАВА 01</div><h3>Пробуждение</h3><p>В столице проходит церемония восстановления. Неожиданное магическое явление прерывает праздник.</p><div class="meta"><span>🎬 Завязка</span><span>2026</span></div></div>
+      <div class="card"><div class="episode-number">ГЛАВА 02</div><h3>След неизвестной маны</h3><p>Аста, Ноэль и Юно получают отдельные задания и обнаруживают, что странные события связаны между собой.</p><div class="meta"><span>🧭 Расследование</span><span>2026</span></div></div>
+      <div class="card"><div class="episode-number">ГЛАВА 03</div><h3>Совет магических рыцарей</h3><p>Капитаны собираются на чрезвычайный совет. Между отрядами возникают разногласия о том, как защищать королевство.</p><div class="meta"><span>🏰 Совет</span><span>2026</span></div></div>
+      <div class="card"><div class="episode-number">ГЛАВА 04</div><h3>За пределами границ</h3><p>Разведывательная группа отправляется к древним руинам, где обнаруживается след силы, не похожей на знакомую магию.</p><div class="meta"><span>⚔️ Новая миссия</span><span>2026</span></div></div>
+    </div>
+
+    <h2 class="season-heading">⭐ Главные герои</h2>
+    <div class="grid-cards">
+      <div class="card"><h3>⚔️ Аста</h3><p>Носитель анти-магии. Его решимость и опыт становятся важнейшей опорой команды.</p><div class="meta"><span>Чёрные Быки</span><span>Анти-магия</span></div></div>
+      <div class="card"><h3>🌊 Ноэль Сильва</h3><p>Маг воды, которая продолжает развивать контроль над своей силой и защищать товарищей.</p><div class="meta"><span>Чёрные Быки</span><span>Магия воды</span></div></div>
+      <div class="card"><h3>🌪️ Юно</h3><p>Сильный маг ветра, готовый взять на себя ответственность за будущее королевства.</p><div class="meta"><span>Золотой Рассвет</span><span>Магия ветра</span></div></div>
+      <div class="card"><h3>🖤 Ями Сукехиро</h3><p>Капитан Чёрных Быков. Его суровые тренировки и нестандартные решения снова пригодятся отряду.</p><div class="meta"><span>Чёрные Быки</span><span>Магия тьмы</span></div></div>
+    </div>
+    <div class="season-note">Примечание: этот раздел — творческая версия второго сезона для сайта Red Anarchy. Главы, события и описания выше не являются подтверждённым официальным сюжетом.</div>
+  </div>
+
+  <a class="back-link" href="index.html">← Вернуться на главную Red Anarchy</a>
+
   <div class="footer-note">
     <p>© Чёрный Клевер • Энциклопедия поклонника • Все данные вдохновлены аниме и мангой | адаптивный дизайн для любого устройства</p>
   </div>
@@ -298,7 +351,8 @@
     magic: document.getElementById('magic-section'),
     guild: document.getElementById('guild-section'),
     kingdom: document.getElementById('kingdom-section'),
-    grimoire: document.getElementById('grimoire-section')
+    grimoire: document.getElementById('grimoire-section'),
+    season2: document.getElementById('season2-section')
   };
 
   const buttons = document.querySelectorAll('.nav-btn');
@@ -334,7 +388,8 @@
   });
 
   // по умолчанию включить первый раздел (Магия)
-  if (sections.magic) activateSection('magic');
+  if (sections.season2) activateSection('season2');
+  else if (sections.magic) activateSection('magic');
   else {
     // запасной вариант
     const firstKey = Object.keys(sections)[0];
