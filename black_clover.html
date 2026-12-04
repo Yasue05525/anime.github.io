@@ -237,11 +237,37 @@
   </div>
 
   <div class="nav-sections">
+    <button class="nav-btn" data-section="characters">🧑‍🤝‍🧑 Персонажи</button>
     <button class="nav-btn" data-section="magic">📖 Список Магии</button>
-    <button class="nav-btn" data-section="guild">🛡️ Список Гильдий</button>
-    <button class="nav-btn" data-section="kingdom">👑 Королевства</button>
+    <button class="nav-btn" data-section="guild">🛡️ Отряды и капитаны</button>
+    <button class="nav-btn" data-section="kingdom">🌍 Великие государства</button>
     <button class="nav-btn" data-section="grimoire">📘 Гримуары</button>
     <button class="nav-btn" data-section="season2">🍀 Сезон 2 · 2026</button>
+  </div>
+
+  <!-- ПЕРСОНАЖИ -->
+  <div id="characters-section" class="section">
+    <div class="season-hero">
+      <div class="season-kicker">Grimoire database · персонажи</div>
+      <h2>🧑‍🤝‍🧑 Герои и легенды мира Клевера</h2>
+      <p>Главные герои, магические рыцари, правители и загадочные личности. Карточки содержат их роль, принадлежность и тип магии.</p>
+      <span class="season-label">База персонажей · обновление 2026</span>
+    </div>
+    <h2 class="season-heading">⭐ Главные герои</h2>
+    <div class="grid-cards">
+      <div class="card"><h3>⚔️ Аста</h3><span class="type-tag">Главный герой</span><p>Упрямый юноша, родившийся без магии. Использует анти-магические мечи и силу Либе.</p><div class="meta"><span>Чёрные Быки</span><span>Анти-магия</span></div></div>
+      <div class="card"><h3>🌪️ Юно Гринберриол</h3><span class="type-tag">Соперник Асты</span><p>Талантливый маг ветра, владеющий четырёхлистным гримуаром и духом ветра Белл.</p><div class="meta"><span>Золотой Рассвет</span><span>Ветер / звёзды</span></div></div>
+      <div class="card"><h3>🌊 Ноэль Сильва</h3><span class="type-tag">Королевская семья</span><p>Дочь дома Сильва. Сильная маг воды, развивает боевые формы и защитные заклинания.</p><div class="meta"><span>Чёрные Быки</span><span>Вода</span></div></div>
+      <div class="card"><h3>🖤 Ями Сукэхиро</h3><span class="type-tag">Капитан</span><p>Капитан Чёрных Быков. Использует магию тьмы и мощные техники меча.</p><div class="meta"><span>Чёрные Быки</span><span>Тьма</span></div></div>
+      <div class="card"><h3>🌹 Шарлотта Розлей</h3><span class="type-tag">Капитан</span><p>Капитан отряда «Синяя Роза». Управляет магией шипов и роз.</p><div class="meta"><span>Синяя Роза</span><span>Шипы</span></div></div>
+      <div class="card"><h3>🔥 Мереолеона Вермиллион</h3><span class="type-tag">Воительница</span><p>Могущественная представительница дома Вермиллион. Известна невероятной физической силой и огненной магией.</p><div class="meta"><span>Алые Львы</span><span>Огонь</span></div></div>
+      <div class="card"><h3>👑 Юлиус Новахроно</h3><span class="type-tag">Король магов</span><p>Правитель магических рыцарей Королевства Клевера, одержимый изучением редких видов магии.</p><div class="meta"><span>Клевер</span><span>Время</span></div></div>
+      <div class="card"><h3>🦁 Фуэголеон Вермиллион</h3><span class="type-tag">Капитан</span><p>Капитан Алых Львов. Благородный и решительный маг огня, связанный с духом Саламандрой.</p><div class="meta"><span>Алые Львы</span><span>Огонь</span></div></div>
+      <div class="card"><h3>🪄 Ванесса Энотека</h3><span class="type-tag">Магический рыцарь</span><p>Участница Чёрных Быков. Её магия нити способна влиять на ход судьбы.</p><div class="meta"><span>Чёрные Быки</span><span>Нити</span></div></div>
+      <div class="card"><h3>🌀 Финрал Рулакейс</h3><span class="type-tag">Магический рыцарь</span><p>Специалист пространственной магии, умеющий открывать порталы и перемещать союзников.</p><div class="meta"><span>Чёрные Быки</span><span>Пространство</span></div></div>
+      <div class="card"><h3>⚡ Лак Вольтия</h3><span class="type-tag">Магический рыцарь</span><p>Весёлый и азартный боец, использующий молниеносную магию и ближний бой.</p><div class="meta"><span>Чёрные Быки</span><span>Молния</span></div></div>
+      <div class="card"><h3>🛡️ Но́зель Сильва</h3><span class="type-tag">Капитан</span><p>Капитан Серебряных Орлов. Хладнокровный маг ртути из королевского дома Сильва.</p><div class="meta"><span>Серебряные Орлы</span><span>Ртуть</span></div></div>
+    </div>
   </div>
 
   <!-- РАЗДЕЛ МАГИЯ -->
@@ -259,32 +285,50 @@
     </div>
   </div>
 
-  <!-- РАЗДЕЛ ГИЛЬДИИ (отряды магических рыцарей) -->
+  <!-- ОТРЯДЫ И КАПИТАНЫ -->
   <div id="guild-section" class="section">
-    <h2 style="margin-bottom: 1.2rem;">🛡️ 9 отрядов Королевских магических рыцарей</h2>
-    <div class="grid-cards">
-      <div class="card"><h3>🐉 Чёрный Бык <span>Black Bull</span></h3><p>Самый безумный, но сильнейший отряд. Капитан — Ями Сукехиро. Члены: Аста, Ноэль, Финрал, Лаки, Ванесса и др.</p><div class="meta"><span>⭐ База: руины</span><span>🤪 Эксцентричность</span></div></div>
-      <div class="card"><h3>🦁 Золотой Рассвет <span>Golden Dawn</span></h3><p>Элита магии. Капитан — Уильям Вендженс. Сильнейшие маги, включая Юно, Клауса, Мирай.</p><div class="meta"><span>🏆 Лучший отряд</span><span>🌬️ Власть ветра</span></div></div>
-      <div class="card"><h3>🦅 Алый Лев <span>Crimson Lion</span></h3><p>Отряд пламени. Капитан — Фуэголеон Вермиллион. Сила и честь.</p><div class="meta"><span>🔥 Мереолеона</span><span>♨️ Лидеры огня</span></div></div>
-      <div class="card"><h3>💜 Фиолетовая Орхидея <span>Purple Orca</span></h3><p>Жесткие дисциплины, бывший капитан Гелдр Пуансо.</p><div class="meta"><span>⚔️ Военная тактика</span><span>🐋 Морские спецоперации</span></div></div>
-      <div class="card"><h3>🟢 Зелёный Мантикора <span>Green Mantis</span></h3><p>Легкие на подъем воины, капитан Джек Зëррих.</p><div class="meta"><span>🌪️ Режущие клинки</span><span>🌿 Стихийная поддержка</span></div></div>
-      <div class="card"><h3>🧱 Синий Розарий <span>Blue Rose</span></h3><p>Женский отряд, капитан Шарлотта Розей.</p><div class="meta"><span>🌹 Шипы и честь</span><span>💙 Битва с проклятием</span></div></div>
-      <div class="card"><h3>🌙 Серебряный Орёл <span>Silver Eagle</span></h3><p>Аристократический отряд, капитан Нойзель Сильва.</p><div class="meta"><span>⚡ Водная магия</span><span>💎 Гордость королевства</span></div></div>
-      <div class="card"><h3>🌲 Корона Ада <span>Coral Peacock</span></h3><p>Цветочный стиль, капитан Дороти Андстром (миры снов).</p><div class="meta"><span>🦚 Иллюзия сна</span><span>🌀 Непредсказуемость</span></div></div>
-      <div class="card"><h3>🌟 Паучий Лилейник <span>Spider Lily</span></h3><p>малоизвестный, но мощный отряд обороны королевства.</p><div class="meta"><span>🕷️ скрытая угроза</span><span>🌺 тайное правосудие</span></div></div>
+    <div class="season-hero">
+      <div class="season-kicker">Magic Knights · Clover Kingdom</div>
+      <h2>🛡️ Девять отрядов магических рыцарей</h2>
+      <p>Каждый отряд имеет капитана, собственный герб, боевой стиль и участников. Здесь собраны все девять отрядов Королевства Клевера.</p>
+      <span class="season-label">Отряды и командование</span>
     </div>
+    <div class="grid-cards">
+      <div class="card"><h3>🐂 Чёрные Быки</h3><span class="type-tag">Капитан: Ями Сукэхиро</span><p>Непредсказуемый отряд, принимающий необычных магов. Среди участников — Аста, Ноэль, Финрал, Ванесса, Лак, Магна, Гордон, Гош и другие.</p><div class="meta"><span>Боевой стиль: универсальный</span><span>Тьма / разные виды</span></div></div>
+      <div class="card"><h3>🌅 Золотой Рассвет</h3><span class="type-tag">Капитан: Уильям Вендженс</span><p>Один из сильнейших и наиболее престижных отрядов. Среди участников — Юно, Мимоза, Клаус и Лангрис.</p><div class="meta"><span>Элитный отряд</span><span>Мировое дерево / ветер</span></div></div>
+      <div class="card"><h3>🦁 Алые Львы</h3><span class="type-tag">Капитан: Фуэголеон Вермиллион</span><p>Отряд, известный дисциплиной, храбростью и мощной огненной магией. Мереолеона также занимает важное место в его командовании.</p><div class="meta"><span>Дом Вермиллион</span><span>Огонь</span></div></div>
+      <div class="card"><h3>🦅 Серебряные Орлы</h3><span class="type-tag">Капитан: Нозель Сильва</span><p>Аристократический отряд с высокими требованиями к подготовке. В его рядах служат представители дома Сильва.</p><div class="meta"><span>Дом Сильва</span><span>Ртуть</span></div></div>
+      <div class="card"><h3>🌹 Синяя Роза</h3><span class="type-tag">Капитан: Шарлотта Розлей</span><p>Отряд с сильной командной дисциплиной. В основном состоит из женщин-рыцарей и специализируется на магии шипов.</p><div class="meta"><span>Командная тактика</span><span>Шипы</span></div></div>
+      <div class="card"><h3>🟢 Зелёные Богомолы</h3><span class="type-tag">Капитан: Джек Потрошитель</span><p>Отряд агрессивного боевого стиля. Капитан известен магией разрезания и любовью к сильным противникам.</p><div class="meta"><span>Наступление</span><span>Разрезание</span></div></div>
+      <div class="card"><h3>🦚 Бирюзовые Павлины</h3><span class="type-tag">Капитан: Дороти Ансворт</span><p>Загадочный отряд, чья капитан владеет магией снов и измерением Гламурного мира.</p><div class="meta"><span>Иллюзии и поддержка</span><span>Сны</span></div></div>
+      <div class="card"><h3>🐋 Фиолетовые Косатки</h3><span class="type-tag">Капитан: Кайзер Гранворка</span><p>Отряд оборонительного направления. Кайзер известен магией вихря и защитными способностями.</p><div class="meta"><span>Оборона</span><span>Вихрь</span></div></div>
+      <div class="card"><h3>🦌 Аква-олени</h3><span class="type-tag">Капитан: Рилл Буасмортье</span><p>Творческий и необычный отряд. Его капитан использует магию живописи, воплощая нарисованные образы.</p><div class="meta"><span>Гибкая тактика</span><span>Живопись</span></div></div>
+    </div>
+    <div class="season-note">Примечание: составы и должности могут меняться по ходу сюжета. Здесь указаны наиболее известные капитаны и участники.</div>
   </div>
 
-  <!-- РАЗДЕЛ КОРОЛЕВСТВА -->
+  <!-- ВЕЛИКИЕ ГОСУДАРСТВА -->
   <div id="kingdom-section" class="section">
-    <h2 style="margin-bottom: 1rem;">🏰 Ключевые королевства мира Clover</h2>
-    <div class="grid-cards">
-      <div class="card"><h3>🍀 Королевство Клевер <span>Clover Kingdom</span></h3><p>Главное место действия. 4 листа клевера — удача, редко 5 листов — демонический гримуар. Столица — Королевская столица.</p><div class="meta"><span>👑 Маг-Король: Юлиус Новахрон</span><span>🏰 9 отрядов</span></div></div>
-      <div class="card"><h3>❄️ Королевство Бриллиант <span>Diamond Kingdom</span></h3><p>Враги Клевера, генетические эксперименты. Сильнейшие воины: Лот, Брока, Марс.</p><div class="meta"><span>💎 Жестокая иерархия</span><span>⚙️ Магические солдаты</span></div></div>
-      <div class="card"><h3>🐉 Королевство Сердце <span>Heart Kingdom</span></h3><p>Магия духов природы. Принцесса Лолопечика, стражи элементалей: Ундина, Саламандра, Гном и Сильф.</p><div class="meta"><span>🌊 Водная магия</span><span>🌺 Мирная элита</span></div></div>
-      <div class="card"><h3>🌪️ Королевство Шипа <span>Spade Kingdom</span></h3><p>Тёмная троица, демоны, морозные земли. Главные антагонисты — Дзено, Ваника, Данте.</p><div class="meta"><span>❄️ Ледяные равнины</span><span>👿 Одолевшие демонов</span></div></div>
-      <div class="card"><h3>✨ Земля Солнца <span>Sun Land / Ями родина</span></h3><p>Загадочная восточная страна, родина Ями. Отличные самурайские техники.</p><div class="meta"><span>⚔️ Кимоно катаны</span><span>🌅 сокрытая земля</span></div></div>
+    <div class="season-hero">
+      <div class="season-kicker">World atlas · four kingdoms and beyond</div>
+      <h2>🌍 Великие государства мира Чёрного Клевера</h2>
+      <p>Политическая карта мира: четыре великих королевства и страна Ями — Земля Солнца. У каждого государства своя культура, власть и магические традиции.</p>
+      <span class="season-label">Государства · столицы · правители</span>
     </div>
+    <h2 class="season-heading">👑 Четыре великих королевства</h2>
+    <div class="grid-cards">
+      <div class="card"><h3>🍀 Королевство Клевер</h3><span class="type-tag">Clover Kingdom</span><p>Одно из четырёх великих королевств. Известно орденами магических рыцарей, дворянскими домами и церемонией получения гримуаров в башнях.</p><div class="meta"><span>Правитель: Король Клевера</span><span>Король магов: Юлиус</span></div></div>
+      <div class="card"><h3>💎 Королевство Бриллиант</h3><span class="type-tag">Diamond Kingdom</span><p>Военное государство, использовавшее магические исследования и усиление бойцов. Его история тесно связана с конфликтами с Клевером.</p><div class="meta"><span>Военная держава</span><span>Марс · Ладрос</span></div></div>
+      <div class="card"><h3>💧 Королевство Сердце</h3><span class="type-tag">Heart Kingdom</span><p>Страна, где широко изучают природную ману и руническую магию. Известна защитными чарами и связью с духами стихий.</p><div class="meta"><span>Правительница: Лолопечка</span><span>Дух: Ундина</span></div></div>
+      <div class="card"><h3>♠️ Королевство Пики</h3><span class="type-tag">Spade Kingdom</span><p>Северное королевство с суровым климатом. Его история связана с демонической силой, династией Гринберриол и конфликтом с Тёмной триадой.</p><div class="meta"><span>Династия: Гринберриол</span><span>Северные земли</span></div></div>
+    </div>
+    <h2 class="season-heading">🌸 Другие земли и территории</h2>
+    <div class="grid-cards">
+      <div class="card"><h3>🌅 Земля Солнца</h3><span class="type-tag">Страна Хино</span><p>Островная страна за морем, родина Ями Сукэхиро. Здесь развиты ки, искусство меча и особые боевые техники.</p><div class="meta"><span>Лидер: Рюдо Рюя</span><span>Рюдзэн-семь</span></div></div>
+      <div class="card"><h3>🌳 Эльфийские земли</h3><span class="type-tag">Историческая территория</span><p>Связаны с древним народом эльфов и трагедией, изменившей историю Королевства Клевера. Не являются отдельным великим королевством.</p><div class="meta"><span>Лихт · Патри</span><span>Древняя история</span></div></div>
+      <div class="card"><h3>🏰 Подземелья и руины</h3><span class="type-tag">Особые зоны</span><p>Древние магические комплексы, где хранятся артефакты, ловушки и следы давно исчезнувших цивилизаций.</p><div class="meta"><span>Исследовательские зоны</span><span>Древняя магия</span></div></div>
+    </div>
+    <div class="season-note">Важно: Земля Солнца (Хино) — отдельная страна, а не пятое из четырёх великих королевств. Эльфийские земли и руины также выделены отдельно, чтобы не смешивать их с государствами.</div>
   </div>
 
   <!-- РАЗДЕЛ ГРИМУАРЫ (ХЗ) но сделаем эпично -->
@@ -348,6 +392,7 @@
 <script>
   // навигация по разделам
   const sections = {
+    characters: document.getElementById('characters-section'),
     magic: document.getElementById('magic-section'),
     guild: document.getElementById('guild-section'),
     kingdom: document.getElementById('kingdom-section'),
@@ -388,7 +433,7 @@
   });
 
   // по умолчанию включить первый раздел (Магия)
-  if (sections.season2) activateSection('season2');
+  if (sections.characters) activateSection('characters');
   else if (sections.magic) activateSection('magic');
   else {
     // запасной вариант
